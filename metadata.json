@@ -1,0 +1,10 @@
+{
+  "name": "EventHub Mãe",
+  "description": "Plataforma multi-evento com sites públicos, painéis de clientes privados, gestão de convidados, mapas de mesas e check-in inteligente por QR Code.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
